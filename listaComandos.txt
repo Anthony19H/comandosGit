@@ -1,0 +1,1 @@
+git clone: Clona el repositorio en un directorio local.
