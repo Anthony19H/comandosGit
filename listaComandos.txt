@@ -1,1 +1,2 @@
 git clone: Clona el repositorio en un directorio local.
+git commit: Guarda permanentemente una captura de los cambios hechos en los archivos y también coloca un mensaje descriptivo al cambio realizado al archivo.
