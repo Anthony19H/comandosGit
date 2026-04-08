@@ -1,2 +1,5 @@
 git clone: Clona el repositorio en un directorio local.
 git commit: Guarda permanentemente una captura de los cambios hechos en los archivos y también coloca un mensaje descriptivo al cambio realizado al archivo.
+git push: Sube tus cambios locales al repositorio remoto.
+git status: Te muestra el estado actual de tu proyecto. Te dice qué archivos has modificado, cuáles están listos para el commit y cuáles no estás siguiendo todavía.
+git add: Añade los archivos modificados al área de preparación.
